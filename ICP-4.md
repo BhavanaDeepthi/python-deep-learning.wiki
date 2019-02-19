@@ -6,7 +6,7 @@ Class ID: 19
 
 Team ID: 7
 
-Youtube Link: 
+Youtube Link: https://youtu.be/t9Tl1ZubaX8
 
 1 . Implementing Naïve Bayes method using scikit-learn library. Use iris dataset available in https://umkc.box.com/s/pm3cebmhxpnczi6h87k2lwwiwdvtxyk8 Use cross validation to create training and testing part. Evaluate the model on testing part.
 
